@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Chelsea Ayu Adhigiadany 👩‍💻</h1>
+<h1 align="center">Hi, I'm Chelsea 👩‍💻</h1>
 
 <p align="center">
   <b>Data Scientist · Data Analyst</b><br/>
