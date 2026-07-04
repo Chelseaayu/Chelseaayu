@@ -84,12 +84,10 @@ I'm a data professional passionate about turning raw data into meaningful insigh
 ---
 
 ## 📊 GitHub Stats
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Chelseaayu&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chelseaayu&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
+  <img src="https://github-readme-stats-chelseaayus-projects.vercel.app/api?username=Chelseaayu&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
+  <img src="https://github-readme-stats-chelseaayus-projects.vercel.app/api/top-langs/?username=Chelseaayu&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
 </p>
-
 ---
 
 <p align="center">
